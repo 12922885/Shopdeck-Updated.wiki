@@ -31,7 +31,16 @@ In order for the ips patch to work, boot into the Luma 3DS menu and turn on "Ena
 2. Launch Charles. Click on "Proxy", then on "SSL Proxying Settings", then click on "Enable SSL Proxying" if not enabled by default.
 3. In the same window, click on "Add" in the "Include" column. Put * in host, and * in port, like this:
 <img width="701" height="527" alt="Screenshot 2026-01-12 183617" src="https://github.com/user-attachments/assets/0ca2f273-dbb0-44a0-b9f6-e07fd7cdd971" />
+
 4. Click on the "Client Certificates" tab. Click on "Create secure store". Put a password of your choice (remember it).
 5. Now, click on the "Add" button. Put * in host and in port like before, and your window should look like this:
 <img width="705" height="135" alt="Screenshot 2026-01-12 183847" src="https://github.com/user-attachments/assets/a9787232-0310-43ea-95f4-f613acea38a2" />
 
+6. Press "Import P12".
+7. Navigate to the path where you put "ClCert.p12", and select it, and click OK.
+8. It should ask for a password. Put  "3ds" as the password, and hit OK. Your window should look like this now:
+<img width="712" height="517" alt="Screenshot 2026-01-12 184911" src="https://github.com/user-attachments/assets/a02e3fdc-c58c-4f47-b109-0cf86fad0feb" />
+
+9. Press OK to finish the setup, and tap OK again.
+
+## 3DS Setup
