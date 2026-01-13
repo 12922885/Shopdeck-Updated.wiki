@@ -79,4 +79,4 @@ If you have issues, however, join this discord server and ask for help in #suppo
 15. Now we are going to start both the servers, in the same terminal type: `python3 or python3.xx manage.py runserver_plus --cert-file [your pem file] --key-file [your pem key file] [your local ip address]:9000`
 16. On a new terminal in the shopdeck updated directory type: `flask --app main run --cert [your pem file] --key [your pem key file] -h [your local ip address] -p 8000` . 
 
-**NOTE, if `flask` isn't recognized use `python3.xx -m flask` instead.**
+**NOTE: If `flask` isn't recognized use `python3.xx -m flask` instead.**
