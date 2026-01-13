@@ -41,6 +41,19 @@ In order for the ips patch to work, boot into the Luma 3DS menu and turn on "Ena
 8. It should ask for a password. Put  "3ds" as the password, and hit OK. Your window should look like this now:
 <img width="712" height="517" alt="Screenshot 2026-01-12 184911" src="https://github.com/user-attachments/assets/a02e3fdc-c58c-4f47-b109-0cf86fad0feb" />
 
-9. Press OK to finish the setup, and tap OK again.
+9. Press done to finish the setup, then tap done again.
 
 ## 3DS Setup
+1. Be sure the SSL Patch is installed if not already (https://github.com/InternalLoss/3DS-SSL-Patch)
+2. Turn on your 3ds and go to system settings on the Home Menu.
+[1914-12-17_02-50-04.086_bot.bmp](https://github.com/user-attachments/files/24578104/1914-12-17_02-50-04.086_bot.bmp)
+
+3. Go to Internet Settings, and select your connection
+4. Select your connection, and select "change settings"
+[1914-12-17_02-51-03.660_bot.bmp](https://github.com/user-attachments/files/24578170/1914-12-17_02-51-03.660_bot.bmp)
+
+5. Go to the 2nd page, and select "Proxy Settings"
+[1914-12-17_02-51-13.274_bot.bmp](https://github.com/user-attachments/files/24578196/1914-12-17_02-51-13.274_bot.bmp)
+
+6. Select Yes, and then select  "Detailed Setup"
+[1914-12-17_02-51-22.159_bot.bmp](https://github.com/user-attachments/files/24578227/1914-12-17_02-51-22.159_bot.bmp)
