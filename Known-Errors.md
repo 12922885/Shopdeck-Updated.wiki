@@ -10,3 +10,9 @@ This can happen for multiple reasons, first is prob a proxy setup issue, try red
       `return JsonResponse({"error": {"code": "3010","message": "The connection to the server has\ntimed out due to user inactivity.\n\nPlease restart Nintendo eShop\nand try again."}}, status=400)`
    `res = {"tax_location": {"state": "United States", "state_code": ds.country, "id": 71647}}`
    `return JsonResponse(res)`
+
+## 007-0614
+This is a error mostly associated with the ticket of the app your trying to install is already installed on your system, try deleting it using fbi.
+
+## 005-4800
+This is associated with maybe the same title id being used on different titles.
