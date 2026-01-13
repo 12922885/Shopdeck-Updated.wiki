@@ -56,4 +56,5 @@ In order for the ips patch to work, boot into the Luma 3DS menu and turn on "Ena
 10. The connection should succeed, you can now return to home menu. You should see nintendo.net connection pings in charles. (It works!)
 
 If it doesn't work, however, remove the proxy settings, go to the 3DS internet browser, write in the address bar "http://[ip]:8888/", replacing "[ip]" with your local ip address, and you should get the unknown client popup to accept. Finally, go back to connection settings and put your proxy settings back, it should now connect.
+
 If you have issues, however, join this discord server and ask for help in #support: https://discord.com/invite/WHrpZvVgdK
