@@ -1,0 +1,5 @@
+* Charles proxy (https://charlesproxy.com/)
+* Git (https://git-scm.com/)
+* Python 3.10-3.13 (Because of compatibality issue in versions above 3.14) (https://python.org)
+* SciresM's SSL Patch (.ips patch added by Internal Loss) (https://github.com/InternalLoss/3DS-SSL-Patch) (For clarification, the "code.ips" file should replace and/or be renamed "0004013000002F02.ips" because its a patch for the Eshop.) (You can replace the one already there.)
+* A linux/unix based terminal (like Ubuntu/Debian and stuff like that) (Macos and WSL for Windows works to! I tested it)
