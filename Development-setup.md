@@ -46,14 +46,14 @@ In order for the ips patch to work, boot into the Luma 3DS menu and turn on "Ena
 ## 3DS Setup
 1. Be sure the SSL Patch is installed if not already (https://github.com/InternalLoss/3DS-SSL-Patch)
 2. Turn on your 3ds and go to system settings on the Home Menu.
-[1914-12-17_02-50-04.086_bot.bmp](https://github.com/user-attachments/files/24578104/1914-12-17_02-50-04.086_bot.bmp)
-
 3. Go to Internet Settings, and select your connection
 4. Select your connection, and select "change settings"
-[1914-12-17_02-51-03.660_bot.bmp](https://github.com/user-attachments/files/24578170/1914-12-17_02-51-03.660_bot.bmp)
-
 5. Go to the 2nd page, and select "Proxy Settings"
-[1914-12-17_02-51-13.274_bot.bmp](https://github.com/user-attachments/files/24578196/1914-12-17_02-51-13.274_bot.bmp)
-
 6. Select Yes, and then select  "Detailed Setup"
-[1914-12-17_02-51-22.159_bot.bmp](https://github.com/user-attachments/files/24578227/1914-12-17_02-51-22.159_bot.bmp)
+7. Put your computer's local IPv4 address as host, and 8888 as the port.
+8. Save the connection with updated settings.
+9. If you see a pop-up on charles saying that there is a unknown connection, this is your 3DS click allow
+10. The connection should succeed, you can now return to home menu. You should see nintendo.net connection pings in charles. (It works!)
+
+If it doesn't work, however, remove the proxy settings, go to the 3DS internet browser, write in the address bar "http://[ip]:8888/", replacing "[ip]" with your local ip address, and you should get the unknown client popup to accept. Finally, go back to connection settings and put your proxy settings back, it should now connect.
+If you have issues, however, join this discord server and ask for help in #support: https://discord.com/invite/WHrpZvVgdK
