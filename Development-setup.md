@@ -92,5 +92,18 @@ If you have issues, however, join this discord server and ask for help in #suppo
 6. Click "Add" here:
 <img width="508" height="376" alt="Screenshot 2026-01-11 144705" src="https://github.com/user-attachments/assets/db46c1dc-caee-43ea-b897-725bb7dbfeeb" />
 
-7. You should see a windows like this:
+You should see a window like this:
 <img width="683" height="671" alt="Screenshot 2026-01-12 202826" src="https://github.com/user-attachments/assets/e205e9b9-861c-430e-bbb3-0256d7d665b6" />
+
+7. click on Type, and select URL.
+8. In "Match", click on "Value", and put "https://ecs.c.shop.nintendowifi.net/".
+9. In "Replace", click on "Value", and put "https://[your local ip address]:8000" 
+It should look like this:
+<img width="664" height="655" alt="Screenshot 2026-01-11 144800" src="https://github.com/user-attachments/assets/4ff425a9-2fd8-485f-9a9a-8ee79f85218d" />
+10. Press done
+11. Repeat steps 7-9 but use "https://ninja.ctr.shop.nintendo.net/" and "https://[your local ip address]:9000"
+12. It should look like this: 
+<img width="665" height="660" alt="Screenshot 2026-01-11 144846" src="https://github.com/user-attachments/assets/2c3ffe9c-2150-492c-ab58-ec5889996edf" />
+
+13. Press ok.
+14. press ok again.
