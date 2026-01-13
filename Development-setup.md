@@ -80,3 +80,11 @@ If you have issues, however, join this discord server and ask for help in #suppo
 16. On a new terminal in the shopdeck updated directory type: `flask --app main run --cert [your pem file] --key [your pem key file] -h [your local ip address] -p 8000` . 
 
 **NOTE: If `flask` isn't recognized use `python3.xx -m flask` instead.**
+
+## Configure Charles with Shopdeck
+1. If Charles isn't open already, open it.
+2. Select to "Tools", "Rewrite" and click on "Enable rewrite".
+3. Select "Add".
+4. Now, click "Add" in "Location".
+5. Put * in all fields, like this:
+<img width="527" height="351" alt="Screenshot 2026-01-12 202439" src="https://github.com/user-attachments/assets/80149698-d728-450e-ad31-0098706fc20d" />
