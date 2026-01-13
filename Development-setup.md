@@ -112,3 +112,4 @@ It should look like this:
 You need to setup your 3DS in the admin panel,you can do this by going to https://[ip]:9000/admin/ and log into your admin usr. Connect to your server by opening the eshop, it should say "your information has been updated, the nintendo eshop will now restart" that means its connected! Now in your admin panel select users, select your user, and in the linked ds line find your 3ds and select it.
 
 ## You're Done!
+You are now done with this guide, if you are having issues with the eshop check the FAQ page in this wiki. Or go to the Shopdeck discord server in #support ( https://discord.com/invite/WHrpZvVgdK )
