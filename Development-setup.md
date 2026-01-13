@@ -63,9 +63,15 @@ If you have issues, however, join this discord server and ask for help in #suppo
 
 ## Shopdeck Setup
 1. Open your Linux terminal
-2. Launch the following command to clone the repository git clone https://github.com/12922885/Shopdeck-Updated.
+2. Launch the following command to clone the repository **git clone https://github.com/12922885/Shopdeck-Updated**.
 3. cd Shopdeck-Updated
-4. To install dependencies, put the following command: python3 or python3.xx -m pip install -r requirements.txt (You will have to install psycopg2 manually because linux sucks, do this command to install the right version "pip install psycopg2-binary==2.9.9")
-5. Now, let's setup the server. Go to shopdeck/settings.py and start modifying things as your liking. Change the key by using https://djecrety.ir/ .
+4. To install dependencies, put the following command: **python3 or python3.xx -m pip install -r requirements.txt** (You will have to install psycopg2 manually because linux sucks, do this command to install the right version "**pip install psycopg2-binary==2.9.9**")
+5. Now, let's setup the server. Go to shopdeck/settings.py and start modifying things as your liking. Generate a new key by using https://djecrety.ir/ .
 6. Go to the end of the same file. In SOAP_URL, put "ecs.c.shop.nintendowifi.net", and for METADATA_API_URL, put "ninja.ctr.shop.nintendo.net". 
-7. Once you've finished making necessary modifications, type python3 or python3.xx manage.py makemigrations and python3 or python3.xx manage.py makemigrations shopdeckdb to prepare database migration.
+7. Once you've finished making necessary modifications, type python3 or python3.xx manage.py makemigrations and python3 or python3.xx manage.py makemigrations shopdeckdb to prepare database migration. 
+8. Now, to migrate the database: python3 or python3.xx manage.py migrate. 
+9. Now we need to make development certificates by using Mkcert https://github.com/FiloSottile/mkcert/releases/
+10. Cd into the folder of the mkcert program. (usually in \Ubuntu\home\linuxbrew\.linuxbrew\Cellar\mkcert\x.x.x )
+11. Execute this command: [mkcert file] [your computer local ip address].
+12. It should now generate 2 files in the directory your terminal ([ip].pem file and a [ip]-key.pem file).
+13. Now, move those files to the shopdeck-updated directory.
