@@ -22,3 +22,7 @@ If you are using a newer version of linux and get an error saying "this enviorme
 * Python 3.10-3.13 (Because of compatibality issue in versions above 3.14) (https://python.org)
 * SciresM's SSL Patch (.ips patch added by Internal Loss) (https://github.com/InternalLoss/3DS-SSL-Patch) (For clarification, the "code.ips" file should replace and/or be renamed "0004013000002F02.ips" because its a patch for the Eshop.) (You can replace the one already there.)
 * A linux/unix based terminal (like Ubuntu/Debian and stuff like that) (Macos and WSL for Windows works to! I tested it)
+
+## Special note about the patch/Charles
+In order for the ips patch to work, boot into the Luma 3DS menu and turn on "Enable loading external FIRMs and modules" and "Enable game patching" then select save and exit. It should work now.
+
