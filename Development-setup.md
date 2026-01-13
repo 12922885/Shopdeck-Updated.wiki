@@ -88,3 +88,9 @@ If you have issues, however, join this discord server and ask for help in #suppo
 4. Now, click "Add" in "Location".
 5. Put * in all fields, like this:
 <img width="527" height="351" alt="Screenshot 2026-01-12 202439" src="https://github.com/user-attachments/assets/80149698-d728-450e-ad31-0098706fc20d" />
+
+6. Click "Add" here:
+<img width="508" height="376" alt="Screenshot 2026-01-11 144705" src="https://github.com/user-attachments/assets/db46c1dc-caee-43ea-b897-725bb7dbfeeb" />
+
+7. You should see a windows like this:
+<img width="683" height="671" alt="Screenshot 2026-01-12 202826" src="https://github.com/user-attachments/assets/e205e9b9-861c-430e-bbb3-0256d7d665b6" />
