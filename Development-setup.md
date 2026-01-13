@@ -24,5 +24,4 @@ If you are using a newer version of linux and get an error saying "this enviorme
 * A linux/unix based terminal (like Ubuntu/Debian and stuff like that) (Macos and WSL for Windows works to! I tested it)
 
 ## Special note about the patch/Charles
-In order for the ips patch to work, boot into the Luma 3DS menu and turn on "Enable loading external FIRMs and modules" and "Enable game patching" then select save and exit. It should work now.
-
+In order for the ips patch to work, boot into the Luma 3DS menu and turn on "Enable loading external FIRMs and modules" and "Enable game patching" then select save and exit. It should work now. If Charles is recording your PC networking activity, disable "windows proxy" by going to "Proxy", "Proxy Settings", and click on the "windows" tab. You should see "windows proxy", disable it. You should be good now.
