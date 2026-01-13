@@ -1,1 +1,0 @@
-https://github.com/12922885/Shopdeck-Updated/wiki/IMPORTANT!
