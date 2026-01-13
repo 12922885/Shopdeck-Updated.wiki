@@ -107,3 +107,8 @@ It should look like this:
 
 13. Press ok.
 14. press ok again.
+
+## So Close!!
+You need to setup your 3DS in the admin panel,you can do this by going to https://[ip]:9000/admin/ and log into your admin usr. Connect to your server by opening the eshop, it should say "your information has been updated, the nintendo eshop will now restart" that means its connected! Now in your admin panel select users, select your user, and in the linked ds line find your 3ds and select it.
+
+## You're Done!
