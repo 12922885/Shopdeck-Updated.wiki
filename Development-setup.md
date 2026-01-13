@@ -7,3 +7,5 @@ But once it works, it works!
 You need a hacked 3DS for Shopdeck to work. Follow https://3ds.hacks.guide/ if you don't have one.
 
 Estimated time: 1 to 2 hours (if you're lucky and your wifi dosen't shit itself)
+
+## r
