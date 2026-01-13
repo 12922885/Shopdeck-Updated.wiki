@@ -16,6 +16,8 @@ For US nnids there was an issue where when you downloaded a app the 3ds would se
 
 If you are using a newer version of linux and get an error saying "this enviorment is externally managed" you need to do this in venv, you can enter venv by doing these commands in your home folder (python3 or python3.xx -m venv venv and source venv/bin/activate)
 
+FYI python3.xx is refering to if you want to use a specific version of python if you have multiple versions of python installed at once like python3.12 or python3.11 etc.
+
 ## Requirements
 * Charles proxy (https://charlesproxy.com/)
 * Git (https://git-scm.com/)
@@ -58,3 +60,12 @@ In order for the ips patch to work, boot into the Luma 3DS menu and turn on "Ena
 If it doesn't work, however, remove the proxy settings, go to the 3DS internet browser, write in the address bar "http://[ip]:8888/", replacing "[ip]" with your local ip address, and you should get the unknown client popup to accept. Finally, go back to connection settings and put your proxy settings back, it should now connect.
 
 If you have issues, however, join this discord server and ask for help in #support: https://discord.com/invite/WHrpZvVgdK
+
+## Shopdeck Setup
+1. Open your Linux terminal
+2. Launch the following command to clone the repository git clone https://github.com/12922885/Shopdeck-Updated.
+3. cd Shopdeck-Updated
+4. To install dependencies, put the following command: python3 or python3.xx -m pip install -r requirements.txt (You will have to install psycopg2 manually because linux sucks, do this command to install the right version "pip install psycopg2-binary==2.9.9")
+5. Now, let's setup the server. Go to shopdeck/settings.py and start modifying things as your liking. Change the key by using https://djecrety.ir/ .
+6. Go to the end of the same file. In SOAP_URL, put "ecs.c.shop.nintendowifi.net", and for METADATA_API_URL, put "ninja.ctr.shop.nintendo.net". 
+7. Once you've finished making necessary modifications, type python3 or python3.xx manage.py makemigrations and python3 or python3.xx manage.py makemigrations shopdeckdb to prepare database migration.
